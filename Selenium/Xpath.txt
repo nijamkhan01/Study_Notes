@@ -1,0 +1,53 @@
+1. //div[starts-with(@id,'ext-element-')]
+2. //div[@id='ext-headercontainer-2']/following-sibling::div //div[contains(@class,'checkbox')]
+3. Sibling Xpath:
+//div[@class='canvas- graph']//a[@href='/accounting.html'][i[@class='icon-usd']]/following-sibling::h4
+//*[@type='submit']//following-sibling::input
+
+4. XPath Ancestor :
+"//div[.//a[text()='SELENIUM']]/ancestor::div[@class='rt-grid-2 rt-omega']/following-sibling::div
+
+5.Using AND and OR:
+//input[@type='submit' and @name='btnLogin']
+//*[@type='submit' OR @name='btnReset']
+
+6.XPath Parent:
+//*[@id='rt-feature']//parent::div
+//*[@id='rt-feature']//parent::div[1]
+//*[@id='java_technologies']//child::li
+//*[@id='java_technologies']//child::li[1]
+
+7.Ancestor:
+//*[text()='Enterprise Testing']//ancestor::div
+//*[text()='Enterprise Testing']//ancestor::div[1]
+
+8.Starts With:
+//label[starts-with(@id,'message')]
+
+9.Xpath axes:
+//*[@type='text']//following::input
+//*[@type='submit']/preceding-sibling::input
+//*[type()='submit']/preceding-sibling::div
+//*[@type='submit']//preceding::input[1]
+//*[@id='rt-feature']//descendant::a
+//*[@id='rt-feature']//descendant::a[1]
+//*[@type='password']//self::input
+
+10.Contain:
+//*[contains(@id,'Element id')]  
+
+11.Checkbox:
+//input[@type='checkbox']
+//input[@type='checkbox' and @name='Active']
+
+(//div[@class='x-icon-el x-font-icon move-to-right-btn large-icon'])[1]
+
+(//input[@type='text'])[25]
+//input[@id='RadPanelBar1_i0_LocationInfoUniqueId_A_CUST_NAME' and @name='RadPanelBar1$i0$LocationInfoUniqueId$A_CUST_NAME']
+
+//td[@class='itemText']/div/span/input
+
+
+
+
+
